@@ -12,7 +12,7 @@ using SAEsquadriasDeAluminioApi.Data;
 namespace SAEsquadriasDeAluminioApi.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20261113163950_init")]
+    [Migration("20261204171056_init")]
     partial class init
     {
         /// <inheritdoc />
